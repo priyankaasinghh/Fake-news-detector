@@ -1,0 +1,11 @@
+text,label
+"Government announces a new scholarship scheme for engineering students.",0
+"Aliens have officially taken over the municipal corporation office today.",1
+"Scientists discover a new exoplanet with conditions that could support life.",0
+"Drinking boiling water with salt completely cures all types of cancer instantly.",1
+"The central bank has decided to keep interest rates steady for the next quarter.",0
+"Local man discovers a magic trick to turn ordinary stones into pure gold.",1
+"Tech companies are investing heavily in artificial intelligence and cloud computing research.",0
+"Eating plastic bags is scientifically proven to improve your memory and focus.",1
+"Global renewable energy capacity grew significantly over the past year.",0
+"Flying cars will become mandatory for daily office commutes starting next Monday.",1
